@@ -18,7 +18,7 @@ Now you can connect the rtl-sdr dongle to your computer, but it wont recognize i
 now you can launch *SDRSharp.exe*, open the hamburger menu and select source then click on RTL-SDR USB. 
 
 rtl-sdr drivers :https://github.com/rtlsdrblog/rtl-sdr-blog/releases (if you want to update, *the drivers are included with sdrsharp*)
-### Wxtolmg
+### Wxtolmg (legacy/advanced)
 #### link : https://www.wraase.de/wxtoimg/
 
 ### VB-audio
