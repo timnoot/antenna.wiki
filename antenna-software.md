@@ -4,7 +4,7 @@
 ### orbitron
 #### link : https://www.stoff.pl/
 
-### rtl-sdr/airspy;SDR
+### rtl-sdr/airspy;SDR (legacy)
 #### link : https://airspy.com/download/
 #### documentation : https://airspy.com/downloads/SDRSharp_Big_Book_v5.5.pdf
 
