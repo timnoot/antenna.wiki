@@ -16,3 +16,5 @@ Now you can connect the **rtl-sdr dongle** to your computer, but it wont recogni
 5. Make sure **audio** is selected under the recorder tab
 
 Once you have selected the frequency you want to receive and press record.
+
+ ## The next step is to decode the audio file into a picture with [[satdump]]
