@@ -6,7 +6,7 @@
 
 ### rtl-sdr/airspy;SDR
 #### link : https://airspy.com/download/
-#### documentatie : https://airspy.com/downloads/SDRSharp_Big_Book_v5.5.pdf
+#### documentation : https://airspy.com/downloads/SDRSharp_Big_Book_v5.5.pdf
 
 ##### installation: 
 The first step is to download the latest release of sdrsharp(**sdrsharp-x86.zip**) from the [airspy website](https://airspy.com/download/) unzip the folder and place it somewhere on your pc. 
