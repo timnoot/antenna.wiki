@@ -5,7 +5,7 @@
 #### installation:
 download the latest version of *SDR++* and install. 
 
-then download the [RTL-SDR drivers](rtl-sdr drivers :https://github.com/rtlsdrblog/rtl-sdr-blog/releases )  and put the *rtlstr.dll* in the sdr++/pp install folder. 
+then download the [RTL-SDR drivers](https://github.com/rtlsdrblog/rtl-sdr-blog/releases )  and put the *rtlstr.dll* in the sdr++/pp install folder. 
 
 Now you can connect the **rtl-sdr dongle** to your computer, but it wont recognize it just jet. It still needs an other driver. download  [zadig](https://zadig.akeo.ie/) start the program and check the top four options under the options menu. select bulk-In interface (interface 0) and make sure the **usb id  is 0BDA 2838 00** then click Install Driver. 
 
