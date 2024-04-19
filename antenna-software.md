@@ -1,6 +1,3 @@
-## antenna software
-
-
 ### orbitron
 #### link : https://www.stoff.pl/
 
