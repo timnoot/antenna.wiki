@@ -3,6 +3,7 @@ Welcome to the Lis dream teamwiki!
 
 ## explaination for use
 [[sdr++]]
+[[satdump]]
 
 ### legacy:
 [[antenna]](leagacy document)
