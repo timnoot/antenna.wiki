@@ -12,6 +12,8 @@ select bulk-In interface (interface 0) and make sure the **usb id  is 0BDA 2838 
  
 
 #### use:
+[[https://imgur.com/XewPU1V.png]]
+
 1. open SDR++ and select RTL-SDR 
 2. Select NFM under the radio tab and set the filter to 50 kHz write 50000 in the bandwidth setting
 3. Click on noise reduction and select NOAA APT
@@ -19,7 +21,7 @@ select bulk-In interface (interface 0) and make sure the **usb id  is 0BDA 2838 
 ![](https://i.imgur.com/6zfbbDA.png)
 
 5. Make sure **audio** is selected under the recorder tab
-[[https://imgur.com/XewPU1V.png]]
+
 
 Once you have selected the frequency you want to receive and press record.
 
