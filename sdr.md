@@ -16,6 +16,12 @@ select bulk-In interface (interface 0) and make sure the **usb id  is 0BDA 2838 
 2. Select NFM under the radio tab and set the filter to 50 kHz write 50000 in the bandwidth setting
 3. Click on noise reduction and select NOAA APT
 4. Choose the frequency of the satellite you want to receive  
+| Satellite | Frequency    | Mode | Bandwidth | Polarisation |
+| --------- | ------------ | ---- | --------- | ------------ |
+| NOAA 15   | 137.62 MHz   | FM   | 50 kHz    | RHCP         |
+| NOAA 18   | 137.9125 MHz | FM   | 50 kHz    | RHCP         |
+| NOAA 19   | 137.1 MHz    | FM   | 50 kHz    | RHCP         |
+
 5. Make sure **audio** is selected under the recorder tab
 
 Once you have selected the frequency you want to receive and press record.
