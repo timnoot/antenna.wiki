@@ -23,7 +23,7 @@ select bulk-In interface (interface 0) and make sure the **usb id  is 0BDA 2838 
 | NOAA 19   | 137.1 MHz    | FM   | 50 kHz    | RHCP         |
 
 5. Make sure **audio** is selected under the recorder tab
-![](https://imgur.com/XewPU1V)
+![image](https://imgur.com/XewPU1V)
 
 Once you have selected the frequency you want to receive and press record.
 
