@@ -10,5 +10,5 @@ This software will be used to decode the audio recording into a satelite image
 
 ##### website for satelite tracking: [[n2yo]]
 
-### legacy:
+## legacy:
 [[antenna software]](legacy document)
