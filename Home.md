@@ -1,6 +1,6 @@
 Welcome to the Lis dream teamwiki!
 ## introduction:
-
+during this project you will learn how to track a NOAA satelite's and decode the images dowloaded from space
 ## explaination for use
 
 ##### recording software: [[sdr]]
