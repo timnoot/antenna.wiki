@@ -26,3 +26,5 @@ select bulk-In interface (interface 0) and make sure the **usb id  is 0BDA 2838 
 Once you have selected the frequency you want to receive and press record.
 
  #### The next step is to decode the audio file into a picture with [[satdump]]
+
+[[home]]
