@@ -4,9 +4,15 @@ In this project, you'll learn how to build, operate, and maintain a Satellite Tr
 ## 3D models and mechanical parts
 
 ## Electronics and software
-You can find the wiring diagram here, and the software here
+#### Wiring Diagram:
+> ![Wiring Diagram](https://github.com/timnoot/antenna/blob/main/documentation/electricial_diagram.png)
+#### Software:
+> You can find the software for the arduino in the github [**here**](https://github.com/timnoot/antenna/blob/main/Antenna%20Arduino%20Software/motor/motor.ino).
 
-## Antenna
+## Antenna recording and decoding
+> <img src="https://github.com/timnoot/antenna/blob/main/documentation/capture.png" alt="Captured Image" width="400"/>
+
+
 ##### Recording software: [[sdr]]
 > This is the software that will be used to record the satelite data message
 ##### Decoding software: [[satdump]]
