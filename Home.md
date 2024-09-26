@@ -4,7 +4,7 @@ In this project, you'll learn how to build, operate, and maintain a Satellite Tr
 ## 3D Models and Mechanical parts
 > <img src="https://github.com/timnoot/antenna/blob/main/documentation/model.png" alt="Model" width="400"/>
 #### 3D models
-> You can download the 3D models for 3D printing here.
+> You can download the 3D models for 3D printing [here](https://github.com/timnoot/antenna/tree/main/3D%20models).
 #### Bill of Materials
 > * Bearing
 > * 2x Stepper Motor
