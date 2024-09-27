@@ -6,10 +6,14 @@ In this project, you'll learn how to build, operate, and maintain a Satellite Tr
 #### 3D models
 > You can download the 3D models for 3D printing [here](https://github.com/timnoot/antenna/tree/main/3D%20models).
 #### Bill of Materials
-> * Bearing
-> * 2x Stepper Motor
+> * Stepper Motor with 47.3mm mounting (2x)
 > * Arduino Nano
 > * Stepper Drivers A4988 
+> * Balls ⌀6 (20x)
+> * Bolts M4x12 (6x)
+> * Bolts with countersunk head M4x10 (2x)
+> * Bolt M4x40
+> * Yaghi antenna
 
 ## Electronics and software
 #### Wiring Diagram:
