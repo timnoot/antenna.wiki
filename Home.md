@@ -14,6 +14,9 @@ In this project, you'll learn how to build, operate, and maintain a Satellite Tr
 > * Bolts with countersunk head M4x10 (2x)
 > * Bolt M4x40
 > * Yaghi antenna
+> * Breadboard
+> * Wire (1m)
+
 
 ## Electronics and software
 #### Wiring Diagram:
